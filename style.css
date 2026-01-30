@@ -1,0 +1,79 @@
+h1 {
+    color: #afaff8;
+    border: 3px solid #dfc36775;
+    border-radius: 20px;
+    text-align: center;
+    font-family: Cambria;
+    font-weight: bold;
+    margin: 20px auto;
+    padding: 20px;
+    width: fit-content;
+
+}
+
+h2 {
+    color: #e7b93b;
+    text-align: center;
+    font-family: Cambria;
+    font-weight: bold;
+    margin: 6px auto;
+    padding: 7px;
+    width: fit-content;
+
+}
+
+body {
+    background-color: rgb(255, 253, 181)
+}
+
+p {
+    color: #e7b93b;
+    font-size: 1.3rem;
+    text-align: center;
+    font-family: Cambria;
+    font-weight: bold
+}
+
+.heading {
+    background-color: #afaff8;
+    color: rgb(35, 11, 57);
+    border: 3px solid #11025275;
+}
+
+#my-button {
+    background-color: #afaff8;
+    border: none;
+    padding: 8px 8px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: rgb(239, 234, 91);
+    font-family: Cambria;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+#my-button:hover {
+    background-color: #afaff8;
+}
+
+nav {
+    background-color: #afaff8;
+    border: none;
+    padding: 8px 8px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    font-family: Cambria;
+}
+
+.navbar-brand {
+    color: rgb(239, 234, 91)
+}
+
+.navbar .nav-link.active {
+    color: rgb(239, 234, 91)
+}
+
+.nav-link {
+    color: rgb(239, 234, 91)
+}

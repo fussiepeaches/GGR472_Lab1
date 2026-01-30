@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japan Destinations</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Nav bar booststrap -->
+     <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand">Helpful Resources</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <!-- Links in nav bar -->
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" <a target="_blank" href="https://mai-ko.com/travel/japan/travel-japan/things-to-do/must-do-tokyo-attractions/?gad_source=1&gad_campaignid=20758914679&gbraid=0AAAAADj15hojFhb93-IQzgvh8Pr3CSAhN&gclid=Cj0KCQiAyvHLBhDlARIsAHxl6xqJzwyH7BG8LU_-Yi2Pb4y8wtR1VB1u_42DVpKQD4wQxHxDYMn_fx0aAnM7EALw_wcB">Sight Seeing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" <a target="_blank" href="https://www.japan-guide.com/e/e3053.html">Shopping</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"  <a target="_blank" href="https://www.eater.com/maps/best-restaurants-tokyo-japan">Food</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+   <!-- Heading and title for website -->
+    <div>
+        <h1>Mapping Fun Spots Across Japan</h1>
+        <h2>Juliette's Must Visit Places</h2>
+    </div>
+    <!-- gif of penguin holding japan flag -->
+    <div class="text-center my-5">
+        <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExM25uN2I0OXBidmFuM2IzeWJ1d3dpbHppN2V1NXNqemRqbnBhZ3FzcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/t5PzDBK9KT9XXnyiZ4/giphy.gif"
+            alt="penguin gif" class="img-fluid">
+    </div>
+<!-- link to website showing example itinerary for japan -->
+    <p>Sample Itinerary of Fun Spots in Japan: <a target="_blank"
+            href="https://thejapantravelblog.com/best-three-days-in-tokyo-itinerary/?gad_source=1&gad_campaignid=22366508545&gbraid=0AAAAACt_Ic9M7ClJDIlhpFvOjNGjcvfAr&gclid=Cj0KCQiAp-zLBhDkARIsABcYc6sZHd0u2BspCtv3H22gaaC0Z8drps1NQmCGdbRkmlvmgqYmJX9Tz-4aAkLsEALw_wcB">Click
+            Here!</a></p>
+
+<!-- js bootstrap link -->
+    </div>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    </div>
+    <!-- button that links to the geojson file -->
+    <div class="container pb-4">
+        <div class=row>
+            <div class="col-md-4 offset-md-4 text-center">
+                <button type="button" class="btn btn-primary mb-3" id="my-button" onclick="
+                window.open('data/map.geojson', '_blank' )">
+                    My link to view geojson file of must visit places!
+                </button>
+
+                <a target="_blank" href="data/map.geojson"></a>
+                <div>
+                </div>
+            </div>
+</body>
+
+</html>
